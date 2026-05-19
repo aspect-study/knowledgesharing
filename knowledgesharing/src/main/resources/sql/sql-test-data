@@ -1,0 +1,5 @@
+INSERT INTO `car_wash` (owner_name, car_model, license_plate, wash_package, appointment_date)
+VALUES ('Aspect', 'Ford Fiesta', 'XYZ789', 3, '2025-06-08 10:00:00');
+
+INSERT INTO `car_wash` (owner_name, car_model, license_plate, wash_package, appointment_date)
+VALUES ('Aspect', 'Honda Civic', 'ABC123', -1, '2025-06-09 14:30:00');
